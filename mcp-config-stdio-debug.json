@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "biotite-mcp": {
+      "command": "uv",
+      "args": ["run", "stdio"],
+      "env": {
+        "PYTHONPATH": "./src",
+        "LOG_LEVEL": "DEBUG"
+      }
+    }
+  }
+} 
